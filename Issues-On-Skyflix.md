@@ -7,4 +7,3 @@ First let's talk about the pytube Error can't access video data. You get this er
 
 ### Can't open video file
 This is a error that happens when a video has some charters excluded in the title. It has a algorithm that opens the video. If there is a problem report it to me!
-![code](https://user-images.githubusercontent.com/111663675/221368567-c27278cb-04e1-419b-bdb7-bb7d63f267e2.png)
