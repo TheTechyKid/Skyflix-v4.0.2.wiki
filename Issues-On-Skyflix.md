@@ -7,7 +7,9 @@ First let's talk about the pytube Error can't access video data. You get this er
 
 ```
 raise exceptions.PytubeError(
-pytube.exceptions.PytubeError: Exception while accessing title of https://youtube.com/watch?v=XXXXXXXXXXX. Please file a bug report at https://github.com/pytube/pytube
+pytube.exceptions.PytubeError: 
+Exception while accessing title of https://youtube.com/watch?v=XXXXXXXXXXX.
+Please file a bug report at https://github.com/pytube/pytube
 ```
 
 ### Can't open video file
