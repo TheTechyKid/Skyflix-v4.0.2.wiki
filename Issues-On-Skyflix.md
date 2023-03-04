@@ -13,4 +13,4 @@ Please file a bug report at https://github.com/pytube/pytube
 ```
 
 ### Can't open video file
-This is a error that happens when a video has some charters excluded in the title. It has a algorithm that opens the video. If there is a problem report it to me! Pls do not download videos with emojies!
+This is a error that happens when a video has some charters excluded in the title. It has a algorithm that opens the video. If there is a problem report it to me! Pls do not download videos with emojis!
