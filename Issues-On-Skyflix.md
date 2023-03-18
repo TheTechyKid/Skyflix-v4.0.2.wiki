@@ -14,3 +14,10 @@ Please file a bug report at https://github.com/pytube/pytube
 
 ### Can't open video file
 This is a error that happens when a video has some charters excluded in the title. It has a algorithm that opens the video. If there is a problem report it to me! Pls do not download videos with emojis!
+
+### AttributeError: 'NoneType' object has no attribute 'span'
+This is a pytube error. To solve this go to [link](https://github.com/pytube/pytube/issues/1499) to solve it.
+
+`    transform_plan_raw = find_object_from_startpoint(raw_code, match.span()[1] - 1)
+                                                               ^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'span'`
