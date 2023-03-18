@@ -18,15 +18,10 @@ This is a error that happens when a video has some charters excluded in the titl
 ### AttributeError: 'NoneType' object has no attribute 'span'
 This is a pytube error. To solve this go to [link](https://github.com/pytube/pytube/issues/1499) to solve it.
 
-its already fixed : https://github.com/pytube/pytube/issues/1498.
-
-look for the answer of dark9ive. i cite here to the team to close the duplicated issue.
-
 Solution that worked for me:
 
 simply modifying {home}/.local/lib/python3.7/site-packages/pytube/cipher.py
 Line 411
-
 transform_plan_raw = find_object_from_startpoint(raw_code, match.span()[1] - 1)
 to
 
